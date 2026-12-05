@@ -59,3 +59,7 @@ Generated latents, videos, and profiles stay inside ComfyUI's configured output 
 
 - Up to 80 shots are accepted in one unattended run.
 - The final clip is saved without trimming its ending.
+
+## Support
+
+The node is free. If it ran your long renders overnight, you can [sponsor me on GitHub](https://github.com/sponsors/misutesu-desu). That helps me keep it working with new MiniMax H3 and ComfyUI releases.
